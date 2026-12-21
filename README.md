@@ -36,7 +36,7 @@ python main.py
 Note: the beep alert uses `winsound`, so it runs on Windows.
 
 ## Dataset
-Dataset used: <dataset peyar>
+Dataset used: MIMII Dataset
 Link : https://zenodo.org/record/3384388
 
 ## Team
